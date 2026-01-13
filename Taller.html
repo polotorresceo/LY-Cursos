@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Activa tus Dones y Habilidades Internas</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Georgia', serif;
+background: linear-gradient(135deg, #1a0033 0%, #2d1b4e 50%, #4a1a5c 100%);
+color: #fff;
+line-height: 1.6;
+}
+
+.container {
+max-width: 800px;
+margin: 0 auto;
+padding: 20px;
+}
+
+.video-section {
+background: rgba(0, 0, 0, 0.3);
+border-radius: 20px;
+padding: 30px;
+margin-bottom: 40px;
+box-shadow: 0 10px 40px rgba(138, 43, 226, 0.3);
+}
+
+.hook {
+text-align: center;
+margin-bottom: 30px;
+padding: 20px;
+}
+
+.hook h1 {
+font-size: 2.5em;
+color: #ffd700;
+text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+margin-bottom: 20px;
+line-height: 1.2;
+}
+
+.hook .subtitle {
+font-size: 1.3em;
+color: #e6b3ff;
+margin-bottom: 15px;
+}
+
+.hook .question {
+font-size: 1.1em;
+color: #fff;
+font-style: italic;
+margin-top: 20px;
+}
+
+.video-container {
+display: flex;
+justify-content: center;
+margin: 30px 0;
+}
+
+.video-wrapper {
+position: relative;
+width: 315px;
+height: 560px;
+border-radius: 15px;
+overflow: hidden;
+box-shadow: 0 10px 50px rgba(255, 215, 0, 0.3);
+}
+
+.video-wrapper iframe {
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+border: none;
+}
+
+.benefits {
+background: rgba(255, 215, 0, 0.1);
+border-left: 4px solid #ffd700;
+padding: 30px;
+margin: 40px 0;
+border-radius: 10px;
+}
+
+.benefits h2 {
+color: #ffd700;
+font-size: 2em;
+margin-bottom: 25px;
+text-align: center;
+}
+
+.benefit-item {
+display: flex;
+align-items: flex-start;
+margin-bottom: 20px;
+padding: 15px;
+background: rgba(255, 255, 255, 0.05);
+border-radius: 8px;
+transition: transform 0.3s ease;
+}
+
+.benefit-item:hover {
+transform: translateX(10px);
+background: rgba(255, 215, 0, 0.1);
+}
+
+.benefit-icon {
+font-size: 1.5em;
+margin-right: 15px;
+color: #ffd700;
+}
+
+.transformation {
+text-align: center;
+padding: 40px;
+background: rgba(138, 43, 226, 0.2);
+border-radius: 15px;
+margin: 40px 0;
+}
+
+.transformation h2 {
+font-size: 2em;
+color: #ffd700;
+margin-bottom: 20px;
+}
+
+.transformation p {
+font-size: 1.2em;
+margin-bottom: 15px;
+}
+
+.cta-section {
+text-align: center;
+padding: 50px 20px;
+background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+border-radius: 20px;
+margin: 40px 0;
+box-shadow: 0 10px 50px rgba(255, 215, 0, 0.4);
+}
+
+.cta-section h2 {
+color: #1a0033;
+font-size: 2.5em;
+margin-bottom: 20px;
+}
+
+.cta-section p {
+color: #2d1b4e;
+font-size: 1.2em;
+margin-bottom: 30px;
+}
+
+.cta-button {
+display: inline-flex;
+align-items: center;
+gap: 10px;
+background: #25D366;
+color: white;
+padding: 20px 40px;
+font-size: 1.5em;
+text-decoration: none;
+border-radius: 50px;
+font-weight: bold;
+transition: all 0.3s ease;
+box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+}
+
+.cta-button:hover {
+transform: scale(1.05);
+box-shadow: 0 8px 30px rgba(37, 211, 102, 0.6);
+}
+
+.whatsapp-icon {
+width: 30px;
+height: 30px;
+}
+
+.urgency {
+background: rgba(255, 0, 0, 0.2);
+border: 2px solid #ff6b6b;
+padding: 20px;
+border-radius: 10px;
+margin: 30px 0;
+text-align: center;
+}
+
+.urgency h3 {
+color: #ff6b6b;
+font-size: 1.5em;
+margin-bottom: 10px;
+}
+
+.testimonial {
+background: rgba(255, 255, 255, 0.1);
+padding: 25px;
+border-radius: 15px;
+margin: 20px 0;
+font-style: italic;
+border-left: 4px solid #ffd700;
+}
+
+.testimonial-author {
+text-align: right;
+color: #ffd700;
+margin-top: 15px;
+font-weight: bold;
+}
+
+@media (max-width: 768px) {
+.hook h1 {
+font-size: 1.8em;
+}
+
+.video-wrapper {
+width: 280px;
+height: 498px;
+}
+
+.cta-button {
+padding: 15px 30px;
+font-size: 1.2em;
+}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<!-- HOOK MAGNÉTICO -->
+<div class="hook">
+<h1>✨ ¿Y si te dijera que ya tienes TODO el poder dentro de ti? ✨</h1>
+<p class="subtitle">La mayoría de las personas vive desconectada de sus verdaderos dones...</p>
+<p class="question">¿Te has preguntado por qué algunas personas parecen manifestar sus deseos con facilidad mientras tú luchas constantemente?</p>
+</div>
+
+<!-- SECCIÓN DE VIDEO -->
+<div class="video-section">
+<h2 style="text-align: center; margin-bottom: 20px; color: #ffd700;">👇 Descubre el Secreto en Este Video 👇</h2>
+
+<div class="video-container">
+<div class="video-wrapper">
+<!-- REEMPLAZA "VIDEO_ID" con el ID de tu video de YouTube -->
+<!-- Ejemplo: si tu URL es https://www.youtube.com/watch?v=dQw4w9WgXcQ -->
+<!-- El ID sería: dQw4w9WgXcQ -->
+<iframe
+src="https://www.youtube.com/embed/VIDEO_ID"
+title="YouTube video player"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen>
+</iframe>
+</div>
+</div>
+
+<p style="text-align: center; margin-top: 20px; font-size: 0.9em; color: #e6b3ff;">
+⚡ En solo 3 minutos descubrirás por qué has estado buscando afuera lo que siempre estuvo dentro...
+</p>
+</div>
+
+<!-- TRANSFORMACIÓN -->
+<div class="transformation">
+<h2>🌟 La Verdad que Nadie te ha Contado 🌟</h2>
+<p>No necesitas "conseguir" nada nuevo...</p>
+<p>Solo necesitas <strong>ACTIVAR</strong> lo que ya existe en ti.</p>
+<p style="color: #ffd700; font-size: 1.3em; margin-top: 20px;">Y eso es exactamente lo que lograrás en este taller.</p>
+</div>
+
+<!-- BENEFICIOS -->
+<div class="benefits">
+<h2>✨ Lo que Desbloquearás en el Taller ✨</h2>
+
+<div class="benefit-item">
+<span class="benefit-icon">🔮</span>
+<div>
+<strong>Conexión con tu Intuición Profunda:</strong> Aprenderás a escuchar esa voz interior que siempre sabe el camino correcto.
+</div>
+</div>
+
+<div class="benefit-item">
+<span class="benefit-icon">⚡</span>
+<div>
+<strong>Activación de tus Habilidades Dormidas:</strong> Despertarás capacidades que ni siquiera sabías que tenías.
+</div>
+</div>
+
+<div class="benefit-item">
+<span class="benefit-icon">🌌</span>
+<div>
+<strong>Alineación Energética:</strong> Tu energía fluirá en la dirección correcta, multiplicando tus resultados.
+</div>
+</div>
+
+<div class="benefit-item">
+<span class="benefit-icon">💫</span>
+<div>
+<strong>Claridad Mental y Emocional:</strong> Tomarás decisiones desde tu centro de poder, no desde el miedo.
+</div>
+</div>
+
+<div class="benefit-item">
+<span class="benefit-icon">🎯</span>
+<div>
+<strong>Manifestación Consciente:</strong> Aprenderás a co-crear tu realidad desde la unión de energías.
+</div>
+</div>
+
+<div class="benefit-item">
+<span class="benefit-icon">🌟</span>
+<div>
+<strong>Expansión del Conocimiento:</strong> La unión de energías multiplica exponencialmente tu sabiduría interior.
+</div>
+</div>
+</div>
+
+<!-- TESTIMONIAL -->
+<div class="testimonial">
+"Después del taller, todo cambió. Empecé a confiar en mi intuición y las oportunidades comenzaron a aparecer como por arte de magia. Hoy sé que siempre tuve el poder, solo necesitaba activarlo."
+<div class="testimonial-author">- María G., participante anterior</div>
+</div>
+
+<!-- URGENCIA -->
+<div class="urgency">
+<h3>⏰ Cupos Limitados por Grupo Reducido</h3>
+<p>Para garantizar una experiencia transformadora profunda, trabajamos con grupos pequeños.</p>
+<p><strong>Solo quedan 8 lugares disponibles.</strong></p>
+</div>
+
+<!-- LLAMADO A LA ACCIÓN PRINCIPAL -->
+<div class="cta-section">
+<h2>🚀 ¿List@ para Activar tu Poder Interior?</h2>
+<p><strong>TALLER:</strong> Activa tus Dones y Habilidades Internas</p>
+<p style="font-size: 1em; margin-bottom: 10px;">Aportación Voluntaria</p>
+<p style="font-size: 0.9em; color: #2d1b4e;">La inversión en ti mism@ es la más importante que harás</p>
+
+<a href="https://wa.me/522218482898?text=Hola%2C%20quiero%20información%20sobre%20el%20taller%20de%20Activación%20de%20Dones" class="cta-button">
+<svg class="whatsapp-icon" viewBox="0 0 24 24" fill="white">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+</svg>
+Reserva tu Lugar Ahora
+</a>
+
+<p style="margin-top: 20px; font-size: 0.9em; color: #2d1b4e;">
+📱 WhatsApp: 221 848 2898<br>
+Respuesta inmediata
+</p>
+</div>
+
+<!-- ÚLTIMA PALABRA -->
+<div style="text-align: center; padding: 40px 20px; background: rgba(0,0,0,0.3); border-radius: 15px; margin: 40px 0;">
+<h3 style="color: #ffd700; font-size: 1.8em; margin-bottom: 20px;">💎 Una Última Reflexión...</h3>
+<p style="font-size: 1.1em; line-height: 1.8;">
+Puedes seguir buscando respuestas afuera...<br>
+O puedes dar el paso y descubrir que siempre estuvieron dentro de ti.<br><br>
+<strong style="color: #ffd700;">La elección es tuya. El momento es ahora.</strong>
+</p>
+</div>
+
+</div>
+</body>
+</html>
